@@ -1,2 +1,2 @@
-*### Langkah - Langkah pengoperasian Linux Server*
+### Langkah - Langkah pengoperasian Linux Server
 
