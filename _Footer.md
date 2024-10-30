@@ -24,6 +24,7 @@ Secara keseluruhan, kombinasi Linux dan remote server memberikan solusi server y
 ![](https://github.com/Cahyanirwanayoza/Nama-Cahya-Nirwana-Yoza/blob/main/Screenshot%202024-10-31%20013229.png)
 
 ## 6. Start dan cek status port SSH
+![](https://github.com/Cahyanirwanayoza/Nama-Cahya-Nirwana-Yoza/blob/main/Screenshot%202024-10-31%20013640.png)
 
 ## 7. cek Alamat IP
 
