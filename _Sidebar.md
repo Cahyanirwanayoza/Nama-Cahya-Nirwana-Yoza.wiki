@@ -8,3 +8,6 @@
 
 
 ## 3. Start Service dan cek status service openssh
+![](C:\Users\User\OneDrive\Pictures\Screenshots\Screenshot 2024-10-30 231959.png)
+
+##
