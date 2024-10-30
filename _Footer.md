@@ -6,6 +6,19 @@ Di sisi lain, konsep remote server memberikan kemampuan untuk mengelola server s
 
 Secara keseluruhan, kombinasi Linux dan remote server memberikan solusi server yang kuat dan efisien, yang dapat diandalkan oleh bisnis dan organisasi untuk berbagai kebutuhan IT mereka.
 
+1. Bukalah Ubuntu Server dan login ke root
+
+2. Install openssh dalam terminal ubuntu server
+
+3. Start dan cek status service di open ssh
+
+4. Konfigurasi sebagai pengganti port ssh dari 22 ke 40
+
+5. Start dan Cek status port yang terdapat dalam ssh
+
+6. 
+ 
+
 
 
 
