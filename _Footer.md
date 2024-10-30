@@ -8,7 +8,18 @@ Secara keseluruhan, kombinasi Linux dan remote server memberikan solusi server y
 
 1. Bukalah Ubuntu Server dan login ke root
 
+
+
+
+
 2. Install openssh dalam terminal ubuntu server
+
+
+
+
+
+
+
 
 3. Start dan cek status service di open ssh
 
