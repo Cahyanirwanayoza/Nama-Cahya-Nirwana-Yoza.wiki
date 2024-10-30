@@ -21,7 +21,7 @@ Secara keseluruhan, kombinasi Linux dan remote server memberikan solusi server y
 
 
 3. Start dan cek status service di open ssh
-
+![](https://github.com/Cahyanirwanayoza/Nama-Cahya-Nirwana-Yoza/blob/main/Screenshot%202024-10-30%20232213.png)
 
 
 
