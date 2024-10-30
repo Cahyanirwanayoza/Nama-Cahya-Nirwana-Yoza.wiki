@@ -12,6 +12,7 @@ Secara keseluruhan, kombinasi Linux dan remote server memberikan solusi server y
 ![](https://github.com/Cahyanirwanayoza/Nama-Cahya-Nirwana-Yoza/blob/main/Screenshot%202024-10-31%20002956.png)
 
 ## 2. Installasi Openssh dalam terminal ubuntu
+![](https://github.com/Cahyanirwanayoza/Nama-Cahya-Nirwana-Yoza/blob/main/Screenshot%202024-10-31%20002812.png)
 
 3. Start dan cek status service pada openssh
 
