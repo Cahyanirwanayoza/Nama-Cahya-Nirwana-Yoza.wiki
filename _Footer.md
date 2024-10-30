@@ -26,10 +26,7 @@ Secara keseluruhan, kombinasi Linux dan remote server memberikan solusi server y
 
 
 
-
 4. Konfigurasi sebagai pengganti port ssh dari 22 ke 40
-
-
 
 5. Start dan Cek status port yang terdapat dalam ssh
 
