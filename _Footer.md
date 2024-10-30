@@ -35,7 +35,8 @@ Secara keseluruhan, kombinasi Linux dan remote server memberikan solusi server y
 ![](https://github.com/Cahyanirwanayoza/Nama-Cahya-Nirwana-Yoza/blob/main/Screenshot%202024-10-30%20232424.png)
 
 7. Proses cek alamat IP
- 
+
+ ![](https://github.com/Cahyanirwanayoza/Nama-Cahya-Nirwana-Yoza/blob/main/Screenshot%202024-10-30%20232441.png)
 8. Memasukkan Ip dan port pada halaman root pada aplikasi _putty_
 
 9. Power off ubuntu lalu kembali ke halaman virtual box dan login ubuntu server kembali
