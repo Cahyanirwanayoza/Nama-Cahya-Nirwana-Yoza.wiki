@@ -33,4 +33,4 @@ Secara keseluruhan, kombinasi Linux dan remote server memberikan solusi server y
 ![](https://github.com/Cahyanirwanayoza/Nama-Cahya-Nirwana-Yoza/blob/main/Screenshot%202024-10-30%20233403.png)
 
 ## 9. Power off linux ubuntu lalu kembali login ke linux server
-
+![](https://github.com/Cahyanirwanayoza/Nama-Cahya-Nirwana-Yoza/blob/main/Screenshot%202024-10-31%20000123.png)
