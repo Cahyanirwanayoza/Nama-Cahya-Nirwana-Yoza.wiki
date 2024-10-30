@@ -16,10 +16,13 @@ Secara keseluruhan, kombinasi Linux dan remote server memberikan solusi server y
 
 5. Start dan Cek status port yang terdapat dalam ssh
 
-6. 
+6. Proses install Net-Tools
+
+7. Proses cek alamat IP
  
+8. Memasukkan Ip dan port pada halaman root pada aplikasi _putty_
 
-
+9. Power off ubuntu lalu kembali ke halaman virtual box dan login ubuntu server kembali
 
 
 
