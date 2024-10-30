@@ -1,4 +1,4 @@
-###3 Analisis Sistem Operasi Linux dan Remote Server
+###  Analisis Sistem Operasi Linux dan Remote Server
 
 Linux adalah sistem operasi yang handal, aman, dan fleksibel, menjadikannya pilihan utama untuk server di seluruh dunia. Sebagai sistem open-source, Linux memiliki keunggulan dalam hal biaya, keamanan, dan dukungan komunitas yang besar. Selain itu, kemampuannya untuk mendukung multi-user dan multi-tasking membuatnya ideal untuk lingkungan server yang memerlukan stabilitas dan kinerja tinggi.
 
