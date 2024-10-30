@@ -29,7 +29,10 @@ Secara keseluruhan, kombinasi Linux dan remote server memberikan solusi server y
 5. Start dan Cek status port yang terdapat dalam ssh
 
 ![](https://github.com/Cahyanirwanayoza/Nama-Cahya-Nirwana-Yoza/blob/main/Screenshot%202024-10-30%20232213.png)
+
 6. Proses install Net-Tools
+
+![](https://github.com/Cahyanirwanayoza/Nama-Cahya-Nirwana-Yoza/blob/main/Screenshot%202024-10-30%20232424.png)
 
 7. Proses cek alamat IP
  
