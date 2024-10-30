@@ -14,17 +14,18 @@ Secara keseluruhan, kombinasi Linux dan remote server memberikan solusi server y
 ## 2. Installasi Openssh dalam terminal ubuntu
 ![](https://github.com/Cahyanirwanayoza/Nama-Cahya-Nirwana-Yoza/blob/main/Screenshot%202024-10-31%20002812.png)
 
-3. Start dan cek status service pada openssh
+## 3. Start dan cek status service pada openssh
 ![](https://github.com/Cahyanirwanayoza/Nama-Cahya-Nirwana-Yoza/blob/main/Screenshot%202024-10-30%20231959.png)
 
-4. Install net-tools
+## 4. Install net-tools
+![](https://github.com/Cahyanirwanayoza/Nama-Cahya-Nirwana-Yoza/blob/main/Screenshot%202024-10-30%20232424.png)
 
-5. Convert port ssh dari 22 ke 40
+## 5. Convert port ssh dari 22 ke 40
 
-6. Start dan cek status port SSH
+## 6. Start dan cek status port SSH
 
-7. cek Alamat IP
+## 7. cek Alamat IP
 
-8. Tambahkan IP dan Port pada halaman _Putty_
+## 8. Tambahkan IP dan Port pada halaman _Putty_
 
-9. Power off linux ubuntu lalu kembali login
+## 9. Power off linux ubuntu lalu kembali login
