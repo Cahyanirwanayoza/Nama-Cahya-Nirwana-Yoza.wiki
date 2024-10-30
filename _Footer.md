@@ -9,7 +9,7 @@ Secara keseluruhan, kombinasi Linux dan remote server memberikan solusi server y
 ## Langkah - Langkah linux server
 
 ## 1. Bukalah ubuntu server dan login ke halaman root
-https://github.com/Cahyanirwanayoza/Nama-Cahya-Nirwana-Yoza/blob/main/Screenshot%202024-10-31%20002956.png
+![](https://github.com/Cahyanirwanayoza/Nama-Cahya-Nirwana-Yoza/blob/main/Screenshot%202024-10-31%20002956.png)
 
 ## 2. Installasi Openssh dalam terminal ubuntu
 
